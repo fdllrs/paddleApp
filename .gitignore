@@ -1,3 +1,23 @@
-build/
-out/
-.gradle/
+# IDE
+.idea/
+*.iml
+
+# Backend
+backend/.gradle/
+backend/build/
+backend/out/
+
+# Web Frontend
+desktop-web/node_modules/
+desktop-web/dist/
+desktop-web/.eslintcache
+
+# Mobile Frontend
+mobile/.dart_tool/
+mobile/build/
+mobile/.packages
+mobile/.flutter-plugins
+mobile/.flutter-plugins-dependencies
+
+google-services.json
+

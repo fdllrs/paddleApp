@@ -16,7 +16,7 @@ class SecurityConverter (
     override fun convert(source: Jwt): AbstractAuthenticationToken {
         val firebaseUid = source.subject
 
-        val user = userRepository.findUserByFirebaseUid(firebaseUid) ?: return JwtAuthenticationToken(source)
+        val user = userRepository.findUserByFirebaseUid(firebaseUid) ?: return JwtAuthenticationToken(source, emptyList())
 
         return UsernamePasswordAuthenticationToken(user, source, emptyList())
     }

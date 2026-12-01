@@ -1,9 +1,13 @@
 spring:
   datasource:
-    url: jdbc:postgresql://localhost:5432/paddle_db
-    username: paddle_admin
-    password: password1234
+    url: jdbc:postgresql://${DB_HOST:localhost}:${DB_PORT:5432}/paddle_db
+    username: ${DB_USER:paddle_admin}
+    password: ${DB_PASSWORD:password1234}
     driver-class-name: org.postgresql.Driver
+  data:
+    redis:
+      host: ${REDIS_HOST:localhost}
+      port: ${REDIS_PORT:6379}
 
   jpa:
     hibernate:
